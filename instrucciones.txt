@@ -1,0 +1,77 @@
+
+╔══════════════════════════════════════════════════════════════╗
+║                                                              ║
+║              🚗 TU FUTURO AUTO                               ║
+║              INSTRUCCIONES DE EXPORTACIÓN                    ║
+║                                                              ║
+╚══════════════════════════════════════════════════════════════╝
+
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃                                                            ┃
+┃  OPCIÓN 1: SCRIPT AUTOMÁTICO (MÁS FÁCIL)                   ┃
+┃                                                            ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+1. Crear repositorio en GitHub:
+   https://github.com/new
+   Nombre: tu-futuro-auto
+   ❌ NO marcar ninguna opción
+   Click "Create repository"
+
+2. Abrir terminal en esta carpeta
+
+3. Ejecutar:
+   ./git-push.sh
+
+4. Seguir las instrucciones
+
+5. ¡Listo!
+
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃                                                            ┃
+┃  OPCIÓN 2: COMANDOS MANUALES                               ┃
+┃                                                            ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+Copiar y pegar estos comandos en orden:
+
+git init
+git add .
+git commit -m "Initial commit: Tu Futuro Auto"
+git remote add origin https://github.com/TU-USUARIO/tu-futuro-auto.git
+git branch -M main
+git push -u origin main
+
+(Reemplaza TU-USUARIO con tu usuario de GitHub)
+
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃                                                            ┃
+┃  DESPUÉS: DEPLOY EN VERCEL                                 ┃
+┃                                                            ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+1. https://vercel.com
+2. Sign up con GitHub
+3. "Import Git Repository"
+4. Seleccionar "tu-futuro-auto"
+5. Agregar variables:
+   • VITE_SUPABASE_URL
+   • VITE_SUPABASE_ANON_KEY
+6. Deploy
+7. ¡Sitio online!
+
+
+═══════════════════════════════════════════════════════════════
+  📁 ARCHIVOS DE AYUDA
+═══════════════════════════════════════════════════════════════
+
+📜 git-push.sh                → Script automático
+📄 EXPORTAR_A_GITHUB.txt      → Guía paso a paso detallada
+📄 DESCARGAR_Y_DEPLOYAR.txt   → Proceso completo visual
+📄 COMANDOS_RAPIDOS.txt       → Todos los comandos
+📄 START_HERE.md              → Guía completa
+
+═══════════════════════════════════════════════════════════════

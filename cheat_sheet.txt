@@ -1,0 +1,62 @@
+═══════════════════════════════════════════════════════════════
+  🚀 CHEAT SHEET - TU FUTURO AUTO
+═══════════════════════════════════════════════════════════════
+
+┌─────────────────────────────────────────────────────────────┐
+│  SUBIR A GITHUB (copiar todo de una vez)                    │
+└─────────────────────────────────────────────────────────────┘
+
+git init
+git add .
+git commit -m "Initial commit: Tu Futuro Auto"
+git remote add origin https://github.com/TU-USUARIO/tu-futuro-auto.git
+git branch -M main
+git push -u origin main
+
+
+┌─────────────────────────────────────────────────────────────┐
+│  CREAR TABLA EN SUPABASE                                    │
+└─────────────────────────────────────────────────────────────┘
+
+CREATE TABLE kv_store_5cf66d9e (
+  key TEXT PRIMARY KEY,
+  value JSONB NOT NULL
+);
+
+
+┌─────────────────────────────────────────────────────────────┐
+│  VARIABLES DE ENTORNO (Vercel)                              │
+└─────────────────────────────────────────────────────────────┘
+
+VITE_SUPABASE_URL=https://tu-proyecto.supabase.co
+VITE_SUPABASE_ANON_KEY=tu-anon-key
+
+
+┌─────────────────────────────────────────────────────────────┐
+│  DEPLOY BACKEND                                              │
+└─────────────────────────────────────────────────────────────┘
+
+npm install -g supabase
+supabase login
+supabase link --project-ref TU-PROJECT-ID
+supabase functions deploy server
+
+
+┌─────────────────────────────────────────────────────────────┐
+│  ACTUALIZAR (después del primer deploy)                     │
+└─────────────────────────────────────────────────────────────┘
+
+git add .
+git commit -m "Tus cambios"
+git push
+
+
+┌─────────────────────────────────────────────────────────────┐
+│  LINKS                                                       │
+└─────────────────────────────────────────────────────────────┘
+
+Crear repo:     https://github.com/new
+Supabase:       https://supabase.com
+Vercel:         https://vercel.com
+Import Vercel:  https://vercel.com/new
+

@@ -1,0 +1,143 @@
+═══════════════════════════════════════════════════════════════
+    📋 COMANDOS RÁPIDOS - COPIAR Y PEGAR
+═══════════════════════════════════════════════════════════════
+
+
+┌─────────────────────────────────────────────────────────────┐
+│  1️⃣  INSTALAR DEPENDENCIAS                                  │
+└─────────────────────────────────────────────────────────────┘
+
+npm install
+
+
+┌─────────────────────────────────────────────────────────────┐
+│  2️⃣  CREAR TABLA EN SUPABASE (SQL Editor)                   │
+└─────────────────────────────────────────────────────────────┘
+
+CREATE TABLE kv_store_5cf66d9e (
+  key TEXT PRIMARY KEY,
+  value JSONB NOT NULL,
+  created_at TIMESTAMP WITH TIME ZONE DEFAULT NOW()
+);
+
+CREATE INDEX idx_kv_key_prefix ON kv_store_5cf66d9e (key text_pattern_ops);
+
+
+┌─────────────────────────────────────────────────────────────┐
+│  3️⃣  SUBIR A GITHUB                                         │
+└─────────────────────────────────────────────────────────────┘
+
+# Opción A: Usar el script automático
+./setup-git.sh
+
+# Opción B: Comandos manuales
+git init
+git add .
+git commit -m "Initial commit: Tu Futuro Auto"
+git remote add origin https://github.com/TU-USUARIO/tu-futuro-auto.git
+git branch -M main
+git push -u origin main
+
+
+┌─────────────────────────────────────────────────────────────┐
+│  4️⃣  VARIABLES DE ENTORNO PARA VERCEL                      │
+└─────────────────────────────────────────────────────────────┘
+
+Name: VITE_SUPABASE_URL
+Value: https://TU-PROYECTO.supabase.co
+
+Name: VITE_SUPABASE_ANON_KEY
+Value: TU-ANON-KEY
+
+
+┌─────────────────────────────────────────────────────────────┐
+│  5️⃣  DEPLOY BACKEND (Después de Vercel)                     │
+└─────────────────────────────────────────────────────────────┘
+
+npm install -g supabase
+supabase login
+supabase link --project-ref TU-PROJECT-ID
+supabase functions deploy server
+
+
+┌─────────────────────────────────────────────────────────────┐
+│  6️⃣  ACTUALIZAR SITIO (Después del primer deploy)          │
+└─────────────────────────────────────────────────────────────┘
+
+git add .
+git commit -m "Descripción de cambios"
+git push
+
+
+┌─────────────────────────────────────────────────────────────┐
+│  🆘 SOLUCIONAR PROBLEMAS                                    │
+└─────────────────────────────────────────────────────────────┘
+
+# Reinstalar dependencias
+rm -rf node_modules package-lock.json
+npm install
+
+# Ver logs de Vercel
+# Ir a: vercel.com → Tu proyecto → Deployments → Logs
+
+# Verificar variables de entorno
+# Ir a: vercel.com → Tu proyecto → Settings → Environment Variables
+
+
+═══════════════════════════════════════════════════════════════
+    🔗 ENLACES IMPORTANTES
+═══════════════════════════════════════════════════════════════
+
+GitHub (crear repo):  https://github.com/new
+Supabase:             https://supabase.com
+Vercel:               https://vercel.com
+Vercel Import:        https://vercel.com/new
+
+
+═══════════════════════════════════════════════════════════════
+    📁 ESTRUCTURA DE ARCHIVOS
+═══════════════════════════════════════════════════════════════
+
+LEER PRIMERO:
+  📄 START_HERE.md         → Guía paso a paso completa
+  📄 COMANDOS_RAPIDOS.txt  → Este archivo (referencia)
+
+Documentación:
+  📄 README.md             → Descripción del proyecto
+  📄 DEPLOY.md             → Guía de deploy detallada
+  📄 GIT_SETUP.md          → Setup de Git y GitHub
+
+Configuración:
+  ⚙️  package.json         → Dependencias
+  ⚙️  vercel.json          → Configuración de Vercel
+  ⚙️  .env.example         → Variables de entorno
+  ⚙️  .gitignore           → Archivos ignorados
+
+Scripts:
+  📜 setup-git.sh          → Script automático de Git
+
+
+═══════════════════════════════════════════════════════════════
+    ✅ CHECKLIST
+═══════════════════════════════════════════════════════════════
+
+□ Proyecto descargado
+□ npm install ejecutado
+□ Cuenta Supabase creada
+□ Tabla creada en Supabase
+□ Bucket make-5cf66d9e-photos creado (privado)
+□ Credenciales copiadas
+□ Repositorio creado en GitHub
+□ Código subido a GitHub
+□ Proyecto importado en Vercel
+□ Variables de entorno configuradas
+□ Deploy exitoso en Vercel
+□ Backend deployado (supabase functions)
+□ Sitio funcionando
+
+
+═══════════════════════════════════════════════════════════════
+
+            🎯 Lee START_HERE.md para empezar
+
+═══════════════════════════════════════════════════════════════

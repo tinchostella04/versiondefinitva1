@@ -1,0 +1,170 @@
+
+╔══════════════════════════════════════════════════════════════╗
+║                                                              ║
+║        📦 EXPORTAR A GITHUB - COPIAR Y PEGAR                 ║
+║                                                              ║
+╚══════════════════════════════════════════════════════════════╝
+
+
+═══════════════════════════════════════════════════════════════
+  PASO 1: CREAR REPOSITORIO EN GITHUB
+═══════════════════════════════════════════════════════════════
+
+1. Ir a: https://github.com/new
+
+2. Llenar:
+   • Nombre: tu-futuro-auto
+   • Descripción: Plataforma para vender vehículos
+   • ❌ NO marcar "Add a README file"
+   • ❌ NO marcar "Add .gitignore"
+   • ❌ NO marcar "Choose a license"
+
+3. Click "Create repository"
+
+
+═══════════════════════════════════════════════════════════════
+  PASO 2: ABRIR TERMINAL EN LA CARPETA DEL PROYECTO
+═══════════════════════════════════════════════════════════════
+
+Windows:
+  • Abrir la carpeta del proyecto
+  • Click derecho → "Git Bash Here" o "Terminal"
+
+Mac/Linux:
+  • Abrir Terminal
+  • cd /ruta/a/tu-futuro-auto
+
+
+═══════════════════════════════════════════════════════════════
+  PASO 3: EJECUTAR ESTOS COMANDOS (COPIAR TODO)
+═══════════════════════════════════════════════════════════════
+
+┌────────────────────────────────────────────────────────────┐
+│                                                            │
+│  git init                                                  │
+│  git add .                                                 │
+│  git commit -m "Initial commit: Tu Futuro Auto"           │
+│                                                            │
+└────────────────────────────────────────────────────────────┘
+
+
+═══════════════════════════════════════════════════════════════
+  PASO 4: CONECTAR CON TU REPOSITORIO DE GITHUB
+═══════════════════════════════════════════════════════════════
+
+⚠️  IMPORTANTE: Reemplaza "TU-USUARIO" con tu usuario de GitHub
+
+┌────────────────────────────────────────────────────────────┐
+│                                                            │
+│  git remote add origin https://github.com/TU-USUARIO/tu-futuro-auto.git │
+│  git branch -M main                                        │
+│  git push -u origin main                                   │
+│                                                            │
+└────────────────────────────────────────────────────────────┘
+
+
+═══════════════════════════════════════════════════════════════
+  PASO 5: VERIFICAR EN GITHUB
+═══════════════════════════════════════════════════════════════
+
+Ir a: https://github.com/TU-USUARIO/tu-futuro-auto
+
+Deberías ver todos los archivos subidos ✅
+
+
+╔══════════════════════════════════════════════════════════════╗
+║                                                              ║
+║               ✅ ¡CÓDIGO EN GITHUB!                          ║
+║                                                              ║
+║      Siguiente: Deploy en Vercel                            ║
+║                                                              ║
+╚══════════════════════════════════════════════════════════════╝
+
+
+═══════════════════════════════════════════════════════════════
+  AHORA DEPLOY EN VERCEL (2 MINUTOS)
+═══════════════════════════════════════════════════════════════
+
+1. Ir a: https://vercel.com
+
+2. Click "Sign Up" → Login con GitHub
+
+3. Click "Add New..." → "Project"
+
+4. Click "Import Git Repository"
+
+5. Seleccionar "tu-futuro-auto"
+
+6. Agregar variables de entorno:
+
+   ┌────────────────────────────────────────────────────────┐
+   │ Name:  VITE_SUPABASE_URL                               │
+   │ Value: https://tu-proyecto.supabase.co                 │
+   │                                                        │
+   │ Name:  VITE_SUPABASE_ANON_KEY                          │
+   │ Value: eyJhbGc... (tu key de Supabase)                 │
+   └────────────────────────────────────────────────────────┘
+
+7. Click "Deploy"
+
+8. Esperar 2-3 minutos...
+
+9. ✅ ¡Sitio online!
+
+
+═══════════════════════════════════════════════════════════════
+  🆘 SI TIENES PROBLEMAS
+═══════════════════════════════════════════════════════════════
+
+Error: "fatal: not a git repository"
+→ Asegúrate de estar en la carpeta correcta del proyecto
+
+Error: "remote origin already exists"
+→ Ejecutar: git remote remove origin
+→ Luego volver a ejecutar el comando git remote add origin
+
+Error: "failed to push"
+→ Asegúrate de haber creado el repositorio en GitHub primero
+→ Verifica que el nombre del usuario sea correcto
+
+Error: "Permission denied"
+→ Configura Git con tu usuario de GitHub:
+  git config --global user.name "TU-USUARIO"
+  git config --global user.email "tu@email.com"
+
+
+═══════════════════════════════════════════════════════════════
+  🔄 ACTUALIZAR DESPUÉS (cada vez que hagas cambios)
+═══════════════════════════════════════════════════════════════
+
+┌────────────────────────────────────────────────────────────┐
+│ git add .                                                  │
+│ git commit -m "Descripción de tus cambios"                 │
+│ git push                                                   │
+└────────────────────────────────────────────────────────────┘
+
+Vercel detecta el cambio y hace deploy automático! 🚀
+
+
+═══════════════════════════════════════════════════════════════
+  ✅ CHECKLIST
+═══════════════════════════════════════════════════════════════
+
+□ Repositorio creado en GitHub
+□ Terminal abierta en carpeta del proyecto
+□ git init ejecutado
+□ git add . ejecutado
+□ git commit ejecutado
+□ git remote add origin ejecutado
+□ git push ejecutado
+□ Código visible en GitHub
+□ Proyecto importado en Vercel
+□ Variables de entorno agregadas
+□ Deploy exitoso
+
+
+═══════════════════════════════════════════════════════════════
+
+         🎉 ¡Tu código está en GitHub y Vercel! 🎉
+
+═══════════════════════════════════════════════════════════════

@@ -1,0 +1,163 @@
+
+╔══════════════════════════════════════════════════════════════╗
+║                                                              ║
+║        🚀 DESCARGAR Y DEPLOYAR EN 4 PASOS                    ║
+║                                                              ║
+╚══════════════════════════════════════════════════════════════╝
+
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃  PASO 1: DESCARGAR DESDE FIGMA MAKE                        ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+   1. En Figma Make → Click en botón "Export" o "Download"
+   2. Se descarga un archivo ZIP
+   3. Extraer el ZIP en tu computadora
+   4. Abrir la carpeta en tu terminal/editor
+
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃  PASO 2: SUBIR A GITHUB (3 comandos)                       ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+   Primero, crear repo en GitHub:
+   → https://github.com/new
+   → Nombre: tu-futuro-auto
+   → NO marcar "Add README"
+   → Create repository
+
+   Luego, en tu terminal:
+
+   ┌────────────────────────────────────────────────────────┐
+   │ git init                                               │
+   │ git add .                                              │
+   │ git commit -m "Initial commit"                         │
+   │ git remote add origin https://github.com/TU-USUARIO/tu-futuro-auto.git │
+   │ git branch -M main                                     │
+   │ git push -u origin main                                │
+   └────────────────────────────────────────────────────────┘
+
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃  PASO 3: CONFIGURAR SUPABASE (5 minutos)                  ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+   1. Ir a: https://supabase.com
+   2. Sign up (gratis)
+   3. New Project → tufuturoauto
+   4. SQL Editor → Ejecutar:
+
+   ┌────────────────────────────────────────────────────────┐
+   │ CREATE TABLE kv_store_5cf66d9e (                       │
+   │   key TEXT PRIMARY KEY,                                │
+   │   value JSONB NOT NULL                                 │
+   │ );                                                     │
+   └────────────────────────────────────────────────────────┘
+
+   5. Storage → Create bucket → make-5cf66d9e-photos (PRIVADO)
+   6. Settings → API → Copiar:
+      • Project URL
+      • anon public key
+
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃  PASO 4: DEPLOY EN VERCEL (2 minutos)                     ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+   1. Ir a: https://vercel.com
+   2. Sign up con GitHub
+   3. Add New → Project
+   4. Import Git Repository → Seleccionar tu-futuro-auto
+   5. Agregar variables de entorno:
+
+   ┌────────────────────────────────────────────────────────┐
+   │ VITE_SUPABASE_URL                                      │
+   │ → https://tu-proyecto.supabase.co                      │
+   │                                                        │
+   │ VITE_SUPABASE_ANON_KEY                                 │
+   │ → eyJhbGc... (tu key)                                  │
+   └────────────────────────────────────────────────────────┘
+
+   6. Click "Deploy"
+   7. Esperar 2-3 minutos
+   8. ✅ ¡Listo!
+
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃  PASO 5: DEPLOY BACKEND (1 minuto)                        ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+   En tu terminal:
+
+   ┌────────────────────────────────────────────────────────┐
+   │ npm install -g supabase                                │
+   │ supabase login                                         │
+   │ supabase link --project-ref TU-PROJECT-ID              │
+   │ supabase functions deploy server                       │
+   └────────────────────────────────────────────────────────┘
+
+   (TU-PROJECT-ID está en la URL de Supabase)
+
+
+╔══════════════════════════════════════════════════════════════╗
+║                                                              ║
+║                    ✅ ¡COMPLETADO!                           ║
+║                                                              ║
+║    Tu sitio está en:                                        ║
+║    https://tu-proyecto.vercel.app                           ║
+║                                                              ║
+╚══════════════════════════════════════════════════════════════╝
+
+
+═══════════════════════════════════════════════════════════════
+  🌐 URLs IMPORTANTES
+═══════════════════════════════════════════════════════════════
+
+GitHub:    https://github.com/tu-usuario/tu-futuro-auto
+Vercel:    https://tu-proyecto.vercel.app
+Admin:     https://tu-proyecto.vercel.app/admin
+Catálogo:  https://tu-proyecto.vercel.app/vehiculos
+
+
+═══════════════════════════════════════════════════════════════
+  🔄 ACTUALIZAR EL SITIO (después)
+═══════════════════════════════════════════════════════════════
+
+Cada vez que hagas cambios:
+
+┌────────────────────────────────────────────────────────────┐
+│ git add .                                                  │
+│ git commit -m "Descripción del cambio"                     │
+│ git push                                                   │
+└────────────────────────────────────────────────────────────┘
+
+Vercel hace deploy automático! 🚀
+
+
+═══════════════════════════════════════════════════════════════
+  💰 COSTOS
+═══════════════════════════════════════════════════════════════
+
+GitHub:    $0/mes ✅
+Supabase:  $0/mes (hasta 500 MB) ✅
+Vercel:    $0/mes ✅
+
+TOTAL:     $0/mes
+
+
+═══════════════════════════════════════════════════════════════
+  🆘 SI ALGO FALLA
+═══════════════════════════════════════════════════════════════
+
+Lee estos archivos en orden:
+
+1. ARREGLAR_ERRORES.md → Soluciones comunes
+2. START_HERE.md → Guía detallada completa
+3. DEPLOY.md → Información adicional
+
+
+═══════════════════════════════════════════════════════════════
+
+         🎉 ¡Éxito con Tu Futuro Auto! 🚗💨
+
+═══════════════════════════════════════════════════════════════
